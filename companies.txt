@@ -1,6 +1,6 @@
 # One per line: ats:slug   (slug = last part of the careers URL)
-# greenhouse -> job-boards.greenhouse.io/<slug>
-# lever      -> jobs.lever.co/<slug>
+# greenhouse -> job-boards.greenhouse.io/<slug> or job-boards.eu.greenhouse.io/<slug>
+# lever      -> jobs.lever.co/<slug> or jobs.eu.lever.co/<slug>
 # ashby      -> jobs.ashbyhq.com/<slug>
 # Bad slugs are skipped and logged, so it is safe to experiment.
 
@@ -12,12 +12,25 @@ ashby:taktile      # Berlin, Senior Full-Stack, AI agents
 ashby:statista     # Hamburg/Berlin, React/Next.js/Node
 ashby:voize        # Germany, Senior Fullstack, AI health
 ashby:stackfuel    # Berlin, Senior Fullstack AI
+ashby:kuro         # Berlin, AI engineering
+ashby:zenjob       # Berlin, staffing platform
+ashby:integral-de  # Berlin, Senior Product Engineer
 greenhouse:smartlyio   # Berlin, TypeScript/React
-greenhouse:contentful  # Berlin HQ, board responds
+greenhouse:contentful  # Berlin HQ
+greenhouse:speechify   # Berlin, remote roles
+greenhouse:ojin        # Berlin or remote EU, Product Engineer (React/TS/Node)
+greenhouse:digitalservice  # Berlin, federal digital agency
+greenhouse:idnow       # Berlin/Munich
+greenhouse:skdse       # STARK, Berlin defence tech, large board
+greenhouse:internationalcopyrightenterpriseservices  # ICE Services, Berlin
+lever:quantco-     # Europe/Berlin, Frontend Software Engineer (React)
 
 # --- Remote, EU-friendly ---
 greenhouse:gitlab  # remote, many EU roles
 ashby:ashby        # remote EU, Product Engineering roles
+ashby:reedsy       # remote Europe, Senior Frontend/Node/TypeScript
+ashby:plentific    # remote (UK/Germany/EU), Senior Frontend React/TS
+ashby:clickhouse   # remote EMEA, TypeScript/React roles
 
 # --- Berlin companies, slugs guessed (the script skips them if wrong) ---
 greenhouse:n26

@@ -20,7 +20,8 @@ def iso_ms(ms):
     return datetime.datetime.fromtimestamp(ms / 1000).date().isoformat()
 
 def greenhouse(slug):
-    d = get(f"https://boards-api.greenhouse.io/v1/boards/{slug}/jobs?content=true")
+    try: d = get(f"https://boards-api.greenhouse.io/v1/boards/{slug}/jobs?content=true")
+    except Exception: d = get(f"https://boards-api.eu.greenhouse.io/v1/boards/{slug}/jobs?content=true")
     for j in d.get("jobs", []):
         loc = (j.get("location") or {}).get("name", "")
         yield dict(source="Greenhouse", id=f"gh-{slug}-{j['id']}", title=j["title"], company=slug,
