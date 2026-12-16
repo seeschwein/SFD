@@ -1,0 +1,17 @@
+<!doctype html><meta charset=utf-8><title>Job board</title><meta name=viewport content="width=device-width">
+<style>body{font:14px system-ui;margin:20px;max-width:1200px}table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid #ddd;padding:6px;text-align:left;vertical-align:top}
+th{background:#f5f5f5}input,select{padding:5px;margin-right:8px}.new{background:#eefbea}</style>
+<h2>Senior Frontend / Full-Stack — Berlin &amp; Remote</h2><div id=meta></div>
+<p><input id=q placeholder="filter..."><select id=st><option value="">all</option><option>new</option><option>saved</option><option>applied</option><option>contacted</option><option>rejected</option></select>
+<label><input type=checkbox id=rm>remote only</label></p>
+<table><thead><tr><th>Score<th>Title<th>Company<th>Location<th>Posted<th>Contact on LinkedIn<th>Status</tr></thead><tbody id=b></tbody></table>
+<script>
+let D=[],S=JSON.parse(localStorage.st||"{}");
+fetch("jobs.json").then(r=>r.json()).then(d=>{D=d.jobs;meta.textContent="Updated "+d.updated+" · "+D.length+" jobs";render()});
+function render(){const f=q.value.toLowerCase(),s=st.value;
+b.innerHTML=D.filter(j=>(!f||JSON.stringify(j).toLowerCase().includes(f))&&(!rm.checked||j.remote)&&(!s||(S[j.id]||j.status)==s))
+.map(j=>`<tr class="${j.first_seen==new Date().toISOString().slice(0,10)?'new':''}"><td>${j.score}<td><a href="${j.url}" target=_blank>${j.title}</a><td>${j.company}<td>${j.location}${j.remote?' 🌍':''}<td>${j.posted}
+<td><a href="${j.hiring_manager_search}" target=_blank>Eng. managers</a> · <a href="${j.recruiter_search}" target=_blank>Recruiters</a>
+<td><select onchange="S['${j.id}']=this.value;localStorage.st=JSON.stringify(S)">${["new","saved","applied","contacted","rejected"].map(o=>`<option ${(S[j.id]||j.status)==o?'selected':''}>${o}</option>`).join("")}</select>`).join("")}
+q.oninput=st.onchange=rm.onchange=render
+</script>
