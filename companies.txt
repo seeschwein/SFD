@@ -1,0 +1,10 @@
+# One per line: ats:slug   (slug = the last part of the careers URL)
+# greenhouse -> boards.greenhouse.io/<slug> or job-boards.greenhouse.io/<slug>
+# lever      -> jobs.lever.co/<slug>
+# ashby      -> jobs.ashbyhq.com/<slug>
+# Bad slugs are skipped and logged, so it is safe to experiment.
+greenhouse:gitlab
+greenhouse:discord
+lever:spotify
+ashby:notion
+ashby:openai
