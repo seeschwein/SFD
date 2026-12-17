@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T14:29",
+ "updated": "2026-12-17T12:20",
  "jobs": [
   {
    "source": "manual",
@@ -30,6 +30,21 @@
    "hiring_manager_search": "https://www.linkedin.com/search/results/people/?keywords=%22Cosuno%22%20%22engineering%20manager%22%20OR%20%22head%20of%20engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22",
    "recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=%22Cosuno%22%20recruiter%20OR%20%22talent%20acquisition%22",
    "first_seen": "2026-12-16",
+   "status": "new"
+  },
+  {
+   "source": "Ashby",
+   "id": "ab-bunch-02041ba5-c735-42bf-b76c-9ae81226ff03",
+   "title": "(Senior) Full-Stack Engineer | Platform Team (f/m/d) | Berlin",
+   "company": "bunch",
+   "location": "Berlin",
+   "remote": false,
+   "url": "https://jobs.ashbyhq.com/bunch/02041ba5-c735-42bf-b76c-9ae81226ff03",
+   "posted": "2026-12-01",
+   "score": 87,
+   "hiring_manager_search": "https://www.linkedin.com/search/results/people/?keywords=%22bunch%22%20%22engineering%20manager%22%20OR%20%22head%20of%20engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22",
+   "recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=%22bunch%22%20recruiter%20OR%20%22talent%20acquisition%22",
+   "first_seen": "2026-12-17",
    "status": "new"
   },
   {
@@ -64,6 +79,21 @@
    "manual": true
   },
   {
+   "source": "Ashby",
+   "id": "ab-voize-fdf34416-644d-493a-8d09-fbcfed58419d",
+   "title": "Senior Fullstack Engineer (m/f/d) - AI Health tech",
+   "company": "voize",
+   "location": "Berlin",
+   "remote": true,
+   "url": "https://jobs.ashbyhq.com/voize/fdf34416-644d-493a-8d09-fbcfed58419d",
+   "posted": "2026-11-25",
+   "score": 85,
+   "hiring_manager_search": "https://www.linkedin.com/search/results/people/?keywords=%22voize%22%20%22engineering%20manager%22%20OR%20%22head%20of%20engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22",
+   "recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=%22voize%22%20recruiter%20OR%20%22talent%20acquisition%22",
+   "first_seen": "2026-12-17",
+   "status": "new"
+  },
+  {
    "source": "manual",
    "id": "seed-5",
    "title": "Senior Full Stack & AI Engineer",
@@ -78,6 +108,66 @@
    "first_seen": "2026-12-16",
    "status": "new",
    "manual": true
+  },
+  {
+   "source": "Ashby",
+   "id": "ab-bunch-a33ff608-5fe0-4b99-9679-74d9a1126ea4",
+   "title": "(Senior) Full-Stack Engineer | Platform Team | Remote Portugal",
+   "company": "bunch",
+   "location": "Portugal",
+   "remote": true,
+   "url": "https://jobs.ashbyhq.com/bunch/a33ff608-5fe0-4b99-9679-74d9a1126ea4",
+   "posted": "2026-12-01",
+   "score": 82,
+   "hiring_manager_search": "https://www.linkedin.com/search/results/people/?keywords=%22bunch%22%20%22engineering%20manager%22%20OR%20%22head%20of%20engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22",
+   "recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=%22bunch%22%20recruiter%20OR%20%22talent%20acquisition%22",
+   "first_seen": "2026-12-17",
+   "status": "new"
+  },
+  {
+   "source": "Ashby",
+   "id": "ab-bunch-e52a2e4d-ad51-4966-ab41-606ec8090752",
+   "title": "(Senior) Full-Stack Engineer | Platform Team | Remote Spain",
+   "company": "bunch",
+   "location": "Spain",
+   "remote": true,
+   "url": "https://jobs.ashbyhq.com/bunch/e52a2e4d-ad51-4966-ab41-606ec8090752",
+   "posted": "2026-12-01",
+   "score": 82,
+   "hiring_manager_search": "https://www.linkedin.com/search/results/people/?keywords=%22bunch%22%20%22engineering%20manager%22%20OR%20%22head%20of%20engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22",
+   "recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=%22bunch%22%20recruiter%20OR%20%22talent%20acquisition%22",
+   "first_seen": "2026-12-17",
+   "status": "new"
+  },
+  {
+   "source": "Ashby",
+   "id": "ab-peec-aee622f9-4b02-4cd1-b8b1-39b2e5f6c3dc",
+   "title": "Senior Fullstack Engineer",
+   "company": "peec",
+   "location": "Berlin",
+   "remote": false,
+   "url": "https://jobs.ashbyhq.com/peec/aee622f9-4b02-4cd1-b8b1-39b2e5f6c3dc",
+   "posted": "2026-11-17",
+   "score": 81,
+   "hiring_manager_search": "https://www.linkedin.com/search/results/people/?keywords=%22peec%22%20%22engineering%20manager%22%20OR%20%22head%20of%20engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22",
+   "recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=%22peec%22%20recruiter%20OR%20%22talent%20acquisition%22",
+   "first_seen": "2026-12-17",
+   "status": "new"
+  },
+  {
+   "source": "Ashby",
+   "id": "ab-peec-6b91aeeb-f051-4f48-8d16-44d3f0a6f186",
+   "title": "Senior Frontend Engineer",
+   "company": "peec",
+   "location": "Berlin",
+   "remote": false,
+   "url": "https://jobs.ashbyhq.com/peec/6b91aeeb-f051-4f48-8d16-44d3f0a6f186",
+   "posted": "2026-11-19",
+   "score": 81,
+   "hiring_manager_search": "https://www.linkedin.com/search/results/people/?keywords=%22peec%22%20%22engineering%20manager%22%20OR%20%22head%20of%20engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22",
+   "recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=%22peec%22%20recruiter%20OR%20%22talent%20acquisition%22",
+   "first_seen": "2026-12-17",
+   "status": "new"
   },
   {
    "source": "Arbeitnow",
@@ -127,6 +217,21 @@
    "manual": true
   },
   {
+   "source": "Ashby",
+   "id": "ab-upvest-bc9437fe-dd30-4ed1-be0c-eed956360476",
+   "title": "Senior Fullstack Engineer (f/m/d)",
+   "company": "upvest",
+   "location": "Berlin",
+   "remote": true,
+   "url": "https://jobs.ashbyhq.com/upvest/bc9437fe-dd30-4ed1-be0c-eed956360476",
+   "posted": "2026-11-24",
+   "score": 79,
+   "hiring_manager_search": "https://www.linkedin.com/search/results/people/?keywords=%22upvest%22%20%22engineering%20manager%22%20OR%20%22head%20of%20engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22",
+   "recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=%22upvest%22%20recruiter%20OR%20%22talent%20acquisition%22",
+   "first_seen": "2026-12-17",
+   "status": "new"
+  },
+  {
    "source": "Arbeitnow",
    "id": "an-freelance-senior-typescript-nextjs-engineers-german-c1-front-end-back-end-ops-ux-ui-london-398635",
    "title": "Freelance Senior TypeScript / Next.js Engineers (m/f/d), German C1: front end, back end, ops, UX/UI",
@@ -156,6 +261,36 @@
    "first_seen": "2026-12-16",
    "status": "new",
    "manual": true
+  },
+  {
+   "source": "Greenhouse",
+   "id": "gh-skdse-5076245101",
+   "title": "Senior Full Stack Engineer - Agentic Command and Control (All genders)",
+   "company": "skdse",
+   "location": "Berlin, Germany; Munich, Bavaria, Germany",
+   "remote": false,
+   "url": "https://job-boards.eu.greenhouse.io/skdse/jobs/5076245101",
+   "posted": "2026-12-11",
+   "score": 75,
+   "hiring_manager_search": "https://www.linkedin.com/search/results/people/?keywords=%22skdse%22%20%22engineering%20manager%22%20OR%20%22head%20of%20engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22",
+   "recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=%22skdse%22%20recruiter%20OR%20%22talent%20acquisition%22",
+   "first_seen": "2026-12-17",
+   "status": "new"
+  },
+  {
+   "source": "Arbeitnow",
+   "id": "an-senior-frontend-engineer-react-berlin-370713",
+   "title": "Senior Frontend Engineer - React",
+   "company": "Researchgate",
+   "location": "Berlin",
+   "remote": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/researchgate/senior-frontend-engineer-react-berlin-370713",
+   "posted": "2026-12-17",
+   "score": 69,
+   "hiring_manager_search": "https://www.linkedin.com/search/results/people/?keywords=%22Researchgate%22%20%22engineering%20manager%22%20OR%20%22head%20of%20engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22",
+   "recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=%22Researchgate%22%20recruiter%20OR%20%22talent%20acquisition%22",
+   "first_seen": "2026-12-17",
+   "status": "new"
   },
   {
    "source": "Arbeitnow",
@@ -215,6 +350,21 @@
    "hiring_manager_search": "https://www.linkedin.com/search/results/people/?keywords=%22intercom%22%20%22engineering%20manager%22%20OR%20%22head%20of%20engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22",
    "recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=%22intercom%22%20recruiter%20OR%20%22talent%20acquisition%22",
    "first_seen": "2026-12-16",
+   "status": "new"
+  },
+  {
+   "source": "Greenhouse",
+   "id": "gh-skdse-4998841101",
+   "title": " Senior Frontend Engineer (All Genders)",
+   "company": "skdse",
+   "location": "Berlin, Germany; Germany",
+   "remote": false,
+   "url": "https://job-boards.eu.greenhouse.io/skdse/jobs/4998841101",
+   "posted": "2026-12-16",
+   "score": 51,
+   "hiring_manager_search": "https://www.linkedin.com/search/results/people/?keywords=%22skdse%22%20%22engineering%20manager%22%20OR%20%22head%20of%20engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22",
+   "recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=%22skdse%22%20recruiter%20OR%20%22talent%20acquisition%22",
+   "first_seen": "2026-12-17",
    "status": "new"
   },
   {
@@ -290,6 +440,21 @@
    "hiring_manager_search": "https://www.linkedin.com/search/results/people/?keywords=%22Bsteuern%22%20%22engineering%20manager%22%20OR%20%22head%20of%20engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22",
    "recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=%22Bsteuern%22%20recruiter%20OR%20%22talent%20acquisition%22",
    "first_seen": "2026-12-16",
+   "status": "new"
+  },
+  {
+   "source": "Ashby",
+   "id": "ab-kombo-ee1b90f2-45c6-44db-acbb-edc099a8968b",
+   "title": "Product Engineer (Full Stack)",
+   "company": "kombo",
+   "location": "Berlin Office",
+   "remote": false,
+   "url": "https://jobs.ashbyhq.com/Kombo/ee1b90f2-45c6-44db-acbb-edc099a8968b",
+   "posted": "2026-11-19",
+   "score": 33,
+   "hiring_manager_search": "https://www.linkedin.com/search/results/people/?keywords=%22kombo%22%20%22engineering%20manager%22%20OR%20%22head%20of%20engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22",
+   "recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=%22kombo%22%20recruiter%20OR%20%22talent%20acquisition%22",
+   "first_seen": "2026-12-17",
    "status": "new"
   },
   {
