@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T12:20",
+ "updated": "2026-12-18T11:57",
  "jobs": [
   {
    "source": "manual",
@@ -324,6 +324,21 @@
   },
   {
    "source": "Arbeitnow",
+   "id": "an-remote-senior-product-engineer-ii-43989",
+   "title": "Senior Product Engineer II",
+   "company": "prolific",
+   "location": "Remote",
+   "remote": true,
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/prolific/remote-senior-product-engineer-ii-43989",
+   "posted": "2026-12-18",
+   "score": 58,
+   "hiring_manager_search": "https://www.linkedin.com/search/results/people/?keywords=%22prolific%22%20%22engineering%20manager%22%20OR%20%22head%20of%20engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22",
+   "recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=%22prolific%22%20recruiter%20OR%20%22talent%20acquisition%22",
+   "first_seen": "2026-12-18",
+   "status": "new"
+  },
+  {
+   "source": "Arbeitnow",
    "id": "an-senior-software-entwickler-php-symfony-react-berlin-hybrid-312444",
    "title": "Senior Software-Entwickler (m/w/d) – PHP/Symfony & React – Berlin - Hybrid",
    "company": "MRP My Recruitment Partners Ltd.",
@@ -368,6 +383,21 @@
    "status": "new"
   },
   {
+   "source": "Arbeitnow",
+   "id": "an-product-engineer-tekkr-network-berlin-351488",
+   "title": "Product Engineer - Tekkr Network",
+   "company": "Tekkr",
+   "location": "Berlin",
+   "remote": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/tekkr/product-engineer-tekkr-network-berlin-351488",
+   "posted": "2026-12-17",
+   "score": 51,
+   "hiring_manager_search": "https://www.linkedin.com/search/results/people/?keywords=%22Tekkr%22%20%22engineering%20manager%22%20OR%20%22head%20of%20engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22",
+   "recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=%22Tekkr%22%20recruiter%20OR%20%22talent%20acquisition%22",
+   "first_seen": "2026-12-18",
+   "status": "new"
+  },
+  {
    "source": "Ashby",
    "id": "ab-openai-26cfb873-f30a-4a13-b7b6-52833ea48ec9",
    "title": "Full Stack Software Engineer, ChatGPT Finances",
@@ -395,6 +425,21 @@
    "hiring_manager_search": "https://www.linkedin.com/search/results/people/?keywords=%22Fluence%20International%2C%20Inc.%22%20%22engineering%20manager%22%20OR%20%22head%20of%20engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22",
    "recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=%22Fluence%20International%2C%20Inc.%22%20recruiter%20OR%20%22talent%20acquisition%22",
    "first_seen": "2026-12-16",
+   "status": "new"
+  },
+  {
+   "source": "Arbeitnow",
+   "id": "an-remote-product-engineer-web-germany-196248",
+   "title": "Product Engineer (Web)",
+   "company": "Searoutes",
+   "location": "Germany",
+   "remote": true,
+   "url": "https://www.arbeitnow.com/jobs/companies/searoutes/remote-product-engineer-web-germany-196248",
+   "posted": "2026-12-17",
+   "score": 46,
+   "hiring_manager_search": "https://www.linkedin.com/search/results/people/?keywords=%22Searoutes%22%20%22engineering%20manager%22%20OR%20%22head%20of%20engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22",
+   "recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=%22Searoutes%22%20recruiter%20OR%20%22talent%20acquisition%22",
+   "first_seen": "2026-12-18",
    "status": "new"
   },
   {
@@ -440,6 +485,21 @@
    "hiring_manager_search": "https://www.linkedin.com/search/results/people/?keywords=%22Bsteuern%22%20%22engineering%20manager%22%20OR%20%22head%20of%20engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22",
    "recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=%22Bsteuern%22%20recruiter%20OR%20%22talent%20acquisition%22",
    "first_seen": "2026-12-16",
+   "status": "new"
+  },
+  {
+   "source": "Arbeitnow",
+   "id": "an-remote-ai-product-engineer-85443",
+   "title": "AI Product Engineer",
+   "company": "Finary",
+   "location": "Remote",
+   "remote": true,
+   "url": "https://www.arbeitnow.fr/jobs/companies/finary/remote-ai-product-engineer-85443",
+   "posted": "2026-12-17",
+   "score": 34,
+   "hiring_manager_search": "https://www.linkedin.com/search/results/people/?keywords=%22Finary%22%20%22engineering%20manager%22%20OR%20%22head%20of%20engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22",
+   "recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=%22Finary%22%20recruiter%20OR%20%22talent%20acquisition%22",
+   "first_seen": "2026-12-18",
    "status": "new"
   },
   {
@@ -530,6 +590,21 @@
    "hiring_manager_search": "https://www.linkedin.com/search/results/people/?keywords=%22openai%22%20%22engineering%20manager%22%20OR%20%22head%20of%20engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22",
    "recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=%22openai%22%20recruiter%20OR%20%22talent%20acquisition%22",
    "first_seen": "2026-12-16",
+   "status": "new"
+  },
+  {
+   "source": "Arbeitnow",
+   "id": "an-senior-full-stack-engineer-ai-native-berlin-141111",
+   "title": "Full-Stack Engineer (AI-Native) (m/f/d)",
+   "company": "ZAUBAR",
+   "location": "Berlin",
+   "remote": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/zaubar/senior-full-stack-engineer-ai-native-berlin-141111",
+   "posted": "2026-12-17",
+   "score": 27,
+   "hiring_manager_search": "https://www.linkedin.com/search/results/people/?keywords=%22ZAUBAR%22%20%22engineering%20manager%22%20OR%20%22head%20of%20engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22",
+   "recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=%22ZAUBAR%22%20recruiter%20OR%20%22talent%20acquisition%22",
+   "first_seen": "2026-12-18",
    "status": "new"
   },
   {
