@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T11:57",
+ "updated": "2026-12-19T11:28",
  "jobs": [
   {
    "source": "manual",
@@ -368,6 +368,21 @@
    "status": "new"
   },
   {
+   "source": "Arbeitnow",
+   "id": "an-product-engineering-lead-qvac-100-remote-london-273021",
+   "title": "Product Engineering Lead (QVAC) (100% remote)",
+   "company": "Tether Operations Limited",
+   "location": "Remote job",
+   "remote": true,
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/tether-operations-limited/product-engineering-lead-qvac-100-remote-london-273021",
+   "posted": "2026-12-18",
+   "score": 52,
+   "hiring_manager_search": "https://www.linkedin.com/search/results/people/?keywords=%22Tether%20Operations%20Limited%22%20%22engineering%20manager%22%20OR%20%22head%20of%20engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22",
+   "recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=%22Tether%20Operations%20Limited%22%20recruiter%20OR%20%22talent%20acquisition%22",
+   "first_seen": "2026-12-19",
+   "status": "new"
+  },
+  {
    "source": "Greenhouse",
    "id": "gh-skdse-4998841101",
    "title": " Senior Frontend Engineer (All Genders)",
@@ -594,6 +609,21 @@
   },
   {
    "source": "Arbeitnow",
+   "id": "an-mobile-engineer-react-native-100-remote-worldwide-united-kindom-458084",
+   "title": "Mobile Engineer - React Native (100% Remote) - Worldwide",
+   "company": "Tether Operations Limited",
+   "location": "Remote job",
+   "remote": true,
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/tether-operations-limited/mobile-engineer-react-native-100-remote-worldwide-united-kindom-458084",
+   "posted": "2026-12-18",
+   "score": 28,
+   "hiring_manager_search": "https://www.linkedin.com/search/results/people/?keywords=%22Tether%20Operations%20Limited%22%20%22engineering%20manager%22%20OR%20%22head%20of%20engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22",
+   "recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=%22Tether%20Operations%20Limited%22%20recruiter%20OR%20%22talent%20acquisition%22",
+   "first_seen": "2026-12-19",
+   "status": "new"
+  },
+  {
+   "source": "Arbeitnow",
    "id": "an-senior-full-stack-engineer-ai-native-berlin-141111",
    "title": "Full-Stack Engineer (AI-Native) (m/f/d)",
    "company": "ZAUBAR",
@@ -665,6 +695,21 @@
    "hiring_manager_search": "https://www.linkedin.com/search/results/people/?keywords=%22openai%22%20%22engineering%20manager%22%20OR%20%22head%20of%20engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22",
    "recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=%22openai%22%20recruiter%20OR%20%22talent%20acquisition%22",
    "first_seen": "2026-12-16",
+   "status": "new"
+  },
+  {
+   "source": "Arbeitnow",
+   "id": "an-fullstack-engineer-agenticops-100-remote-united-kindom-333132",
+   "title": "Fullstack Engineer - AgenticOps (100% Remote)",
+   "company": "Tether Operations Limited",
+   "location": "Remote job",
+   "remote": true,
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/tether-operations-limited/fullstack-engineer-agenticops-100-remote-united-kindom-333132",
+   "posted": "2026-12-18",
+   "score": 22,
+   "hiring_manager_search": "https://www.linkedin.com/search/results/people/?keywords=%22Tether%20Operations%20Limited%22%20%22engineering%20manager%22%20OR%20%22head%20of%20engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22",
+   "recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=%22Tether%20Operations%20Limited%22%20recruiter%20OR%20%22talent%20acquisition%22",
+   "first_seen": "2026-12-19",
    "status": "new"
   },
   {
