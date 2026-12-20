@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T11:28",
+ "updated": "2026-12-20T11:37",
  "jobs": [
   {
    "source": "manual",
@@ -137,6 +137,21 @@
    "hiring_manager_search": "https://www.linkedin.com/search/results/people/?keywords=%22bunch%22%20%22engineering%20manager%22%20OR%20%22head%20of%20engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22",
    "recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=%22bunch%22%20recruiter%20OR%20%22talent%20acquisition%22",
    "first_seen": "2026-12-17",
+   "status": "new"
+  },
+  {
+   "source": "Remotive",
+   "id": "rm-2091138",
+   "title": "Senior React Full-stack Developer",
+   "company": "Lemon.io",
+   "location": "USA, Canada, South Africa, Morocco, Europe, APAC, Latin America (LATAM), Western Asia (Middle East)",
+   "remote": true,
+   "url": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138",
+   "posted": "2026-12-18",
+   "score": 82,
+   "hiring_manager_search": "https://www.linkedin.com/search/results/people/?keywords=%22Lemon.io%22%20%22engineering%20manager%22%20OR%20%22head%20of%20engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22",
+   "recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=%22Lemon.io%22%20recruiter%20OR%20%22talent%20acquisition%22",
+   "first_seen": "2026-12-20",
    "status": "new"
   },
   {
@@ -624,6 +639,21 @@
   },
   {
    "source": "Arbeitnow",
+   "id": "an-remote-frontend-developer-data-visualisation-english-and-french-france-95032",
+   "title": "Frontend Developer (Data Visualisation) (English and French)",
+   "company": "Intetics 2",
+   "location": "France",
+   "remote": true,
+   "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-frontend-developer-data-visualisation-english-and-french-france-95032",
+   "posted": "2026-12-19",
+   "score": 28,
+   "hiring_manager_search": "https://www.linkedin.com/search/results/people/?keywords=%22Intetics%202%22%20%22engineering%20manager%22%20OR%20%22head%20of%20engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22",
+   "recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=%22Intetics%202%22%20recruiter%20OR%20%22talent%20acquisition%22",
+   "first_seen": "2026-12-20",
+   "status": "new"
+  },
+  {
+   "source": "Arbeitnow",
    "id": "an-senior-full-stack-engineer-ai-native-berlin-141111",
    "title": "Full-Stack Engineer (AI-Native) (m/f/d)",
    "company": "ZAUBAR",
@@ -710,6 +740,36 @@
    "hiring_manager_search": "https://www.linkedin.com/search/results/people/?keywords=%22Tether%20Operations%20Limited%22%20%22engineering%20manager%22%20OR%20%22head%20of%20engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22",
    "recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=%22Tether%20Operations%20Limited%22%20recruiter%20OR%20%22talent%20acquisition%22",
    "first_seen": "2026-12-19",
+   "status": "new"
+  },
+  {
+   "source": "Arbeitnow",
+   "id": "an-remote-full-stack-engineer-backend-leaning-payments-engineering-13615",
+   "title": "Full-Stack Engineer (Backend Leaning) - Payments Engineering",
+   "company": "ElevenLabs",
+   "location": "Remote",
+   "remote": true,
+   "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-full-stack-engineer-backend-leaning-payments-engineering-13615",
+   "posted": "2026-12-20",
+   "score": 22,
+   "hiring_manager_search": "https://www.linkedin.com/search/results/people/?keywords=%22ElevenLabs%22%20%22engineering%20manager%22%20OR%20%22head%20of%20engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22",
+   "recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=%22ElevenLabs%22%20recruiter%20OR%20%22talent%20acquisition%22",
+   "first_seen": "2026-12-20",
+   "status": "new"
+  },
+  {
+   "source": "Arbeitnow",
+   "id": "an-remote-full-stack-engineer-backend-leaning-platform-engineering-493255",
+   "title": "Full-Stack Engineer (Backend Leaning) - Platform Engineering",
+   "company": "ElevenLabs",
+   "location": "Remote",
+   "remote": true,
+   "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-full-stack-engineer-backend-leaning-platform-engineering-493255",
+   "posted": "2026-12-20",
+   "score": 22,
+   "hiring_manager_search": "https://www.linkedin.com/search/results/people/?keywords=%22ElevenLabs%22%20%22engineering%20manager%22%20OR%20%22head%20of%20engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22",
+   "recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=%22ElevenLabs%22%20recruiter%20OR%20%22talent%20acquisition%22",
+   "first_seen": "2026-12-20",
    "status": "new"
   },
   {
