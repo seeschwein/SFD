@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T11:37",
+ "updated": "2026-12-21T14:11",
  "jobs": [
   {
    "source": "manual",
@@ -30,6 +30,21 @@
    "hiring_manager_search": "https://www.linkedin.com/search/results/people/?keywords=%22Cosuno%22%20%22engineering%20manager%22%20OR%20%22head%20of%20engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22",
    "recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=%22Cosuno%22%20recruiter%20OR%20%22talent%20acquisition%22",
    "first_seen": "2026-12-16",
+   "status": "new"
+  },
+  {
+   "source": "Arbeitnow",
+   "id": "an-engineering-lead-ts-react-nextjs-ai-100-remote-berlin-105216",
+   "title": "Engineering Lead (m/w/d) TS, React, Next.js & AI 100% Remote",
+   "company": "notara GmbH",
+   "location": "Berlin",
+   "remote": true,
+   "url": "https://www.arbeitnow.com/jobs/companies/notara-gmbh/engineering-lead-ts-react-nextjs-ai-100-remote-berlin-105216",
+   "posted": "2026-12-21",
+   "score": 91,
+   "hiring_manager_search": "https://www.linkedin.com/search/results/people/?keywords=%22notara%20GmbH%22%20%22engineering%20manager%22%20OR%20%22head%20of%20engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22",
+   "recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=%22notara%20GmbH%22%20recruiter%20OR%20%22talent%20acquisition%22",
+   "first_seen": "2026-12-21",
    "status": "new"
   },
   {
@@ -320,6 +335,21 @@
    "hiring_manager_search": "https://www.linkedin.com/search/results/people/?keywords=%22B-works%22%20%22engineering%20manager%22%20OR%20%22head%20of%20engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22",
    "recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=%22B-works%22%20recruiter%20OR%20%22talent%20acquisition%22",
    "first_seen": "2026-12-16",
+   "status": "new"
+  },
+  {
+   "source": "Arbeitnow",
+   "id": "an-junior-product-engineer-ts-react-nextjs-ai-100-remote-berlin-423653",
+   "title": "Junior Product Engineer (m/w/d) TS, React, Next.js & AI 100% Remote",
+   "company": "notara GmbH",
+   "location": "Berlin",
+   "remote": true,
+   "url": "https://www.arbeitnow.com/jobs/companies/notara-gmbh/junior-product-engineer-ts-react-nextjs-ai-100-remote-berlin-423653",
+   "posted": "2026-12-21",
+   "score": 61,
+   "hiring_manager_search": "https://www.linkedin.com/search/results/people/?keywords=%22notara%20GmbH%22%20%22engineering%20manager%22%20OR%20%22head%20of%20engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22",
+   "recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=%22notara%20GmbH%22%20recruiter%20OR%20%22talent%20acquisition%22",
+   "first_seen": "2026-12-21",
    "status": "new"
   },
   {
@@ -665,21 +695,6 @@
    "hiring_manager_search": "https://www.linkedin.com/search/results/people/?keywords=%22ZAUBAR%22%20%22engineering%20manager%22%20OR%20%22head%20of%20engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22",
    "recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=%22ZAUBAR%22%20recruiter%20OR%20%22talent%20acquisition%22",
    "first_seen": "2026-12-18",
-   "status": "new"
-  },
-  {
-   "source": "Ashby",
-   "id": "ab-openai-80c40695-5cd7-4206-96b6-873158a8e696",
-   "title": "Founding Full Stack Software Engineer, Consulting",
-   "company": "openai",
-   "location": "San Francisco",
-   "remote": true,
-   "url": "https://jobs.ashbyhq.com/openai/80c40695-5cd7-4206-96b6-873158a8e696",
-   "posted": "2026-11-05",
-   "score": 22,
-   "hiring_manager_search": "https://www.linkedin.com/search/results/people/?keywords=%22openai%22%20%22engineering%20manager%22%20OR%20%22head%20of%20engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22",
-   "recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=%22openai%22%20recruiter%20OR%20%22talent%20acquisition%22",
-   "first_seen": "2026-12-16",
    "status": "new"
   },
   {
