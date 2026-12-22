@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T14:11",
+ "updated": "2026-12-22T13:28",
  "jobs": [
   {
    "source": "manual",
@@ -324,6 +324,36 @@
   },
   {
    "source": "Arbeitnow",
+   "id": "an-senior-product-engineer-full-stack-backend-focus-berlin-378719",
+   "title": "Senior Product Engineer, Full-Stack: Backend focus (f/m/d)",
+   "company": "Good Hood GmbH / nebenan.de",
+   "location": "Berlin",
+   "remote": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/good-hood-gmbh-nebenande/senior-product-engineer-full-stack-backend-focus-berlin-378719",
+   "posted": "2026-12-21",
+   "score": 69,
+   "hiring_manager_search": "https://www.linkedin.com/search/results/people/?keywords=%22Good%20Hood%20GmbH%20/%20nebenan.de%22%20%22engineering%20manager%22%20OR%20%22head%20of%20engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22",
+   "recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=%22Good%20Hood%20GmbH%20/%20nebenan.de%22%20recruiter%20OR%20%22talent%20acquisition%22",
+   "first_seen": "2026-12-22",
+   "status": "new"
+  },
+  {
+   "source": "Arbeitnow",
+   "id": "an-senior-mobile-product-engineer-kotlin-swift-and-kmp-berlin-91293",
+   "title": "Senior Mobile Product Engineer: Kotlin, Swift and KMP (f/m/d)",
+   "company": "Good Hood GmbH / nebenan.de",
+   "location": "Berlin",
+   "remote": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/good-hood-gmbh-nebenande/senior-mobile-product-engineer-kotlin-swift-and-kmp-berlin-91293",
+   "posted": "2026-12-21",
+   "score": 69,
+   "hiring_manager_search": "https://www.linkedin.com/search/results/people/?keywords=%22Good%20Hood%20GmbH%20/%20nebenan.de%22%20%22engineering%20manager%22%20OR%20%22head%20of%20engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22",
+   "recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=%22Good%20Hood%20GmbH%20/%20nebenan.de%22%20recruiter%20OR%20%22talent%20acquisition%22",
+   "first_seen": "2026-12-22",
+   "status": "new"
+  },
+  {
+   "source": "Arbeitnow",
    "id": "an-freelance-senior-drupal-front-end-developer-remote-berlin-110898",
    "title": "Freelance Senior Drupal Front-end Developer (m/f/d), remote",
    "company": "B-works",
@@ -414,6 +444,21 @@
   },
   {
    "source": "Arbeitnow",
+   "id": "an-ai-native-product-engineer-berlin-68360",
+   "title": "AI-Native Product Engineer (m/w/d)",
+   "company": "Collaboration Betters The World GmbH",
+   "location": "Berlin",
+   "remote": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/collaboration-betters-the-world-gmbh/ai-native-product-engineer-berlin-68360",
+   "posted": "2026-12-22",
+   "score": 57,
+   "hiring_manager_search": "https://www.linkedin.com/search/results/people/?keywords=%22Collaboration%20Betters%20The%20World%20GmbH%22%20%22engineering%20manager%22%20OR%20%22head%20of%20engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22",
+   "recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=%22Collaboration%20Betters%20The%20World%20GmbH%22%20recruiter%20OR%20%22talent%20acquisition%22",
+   "first_seen": "2026-12-22",
+   "status": "new"
+  },
+  {
+   "source": "Arbeitnow",
    "id": "an-product-engineering-lead-qvac-100-remote-london-273021",
    "title": "Product Engineering Lead (QVAC) (100% remote)",
    "company": "Tether Operations Limited",
@@ -500,21 +545,6 @@
    "hiring_manager_search": "https://www.linkedin.com/search/results/people/?keywords=%22Searoutes%22%20%22engineering%20manager%22%20OR%20%22head%20of%20engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22",
    "recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=%22Searoutes%22%20recruiter%20OR%20%22talent%20acquisition%22",
    "first_seen": "2026-12-18",
-   "status": "new"
-  },
-  {
-   "source": "Ashby",
-   "id": "ab-notion-43ffba97-b64a-4c6a-ac13-c803253c9413",
-   "title": "Software Engineering Intern, Frontend (Summer 2027)",
-   "company": "notion",
-   "location": "New York, New York",
-   "remote": true,
-   "url": "https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413",
-   "posted": "2026-11-06",
-   "score": 40,
-   "hiring_manager_search": "https://www.linkedin.com/search/results/people/?keywords=%22notion%22%20%22engineering%20manager%22%20OR%20%22head%20of%20engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22",
-   "recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=%22notion%22%20recruiter%20OR%20%22talent%20acquisition%22",
-   "first_seen": "2026-12-16",
    "status": "new"
   },
   {
