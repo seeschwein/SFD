@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T13:13",
+ "updated": "2026-12-25T13:01",
  "jobs": [
   {
    "source": "manual",
@@ -504,6 +504,21 @@
   },
   {
    "source": "Arbeitnow",
+   "id": "an-full-stack-software-engineer-berlin-82401",
+   "title": "Full Stack / Software Engineer (m/w/d)",
+   "company": "Neotaste",
+   "location": "Berlin",
+   "remote": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/neotaste/full-stack-software-engineer-berlin-82401",
+   "posted": "2026-12-24",
+   "score": 57,
+   "hiring_manager_search": "https://www.linkedin.com/search/results/people/?keywords=%22Neotaste%22%20%22engineering%20manager%22%20OR%20%22head%20of%20engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22",
+   "recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=%22Neotaste%22%20recruiter%20OR%20%22talent%20acquisition%22",
+   "first_seen": "2026-12-25",
+   "status": "new"
+  },
+  {
+   "source": "Arbeitnow",
    "id": "an-product-engineering-lead-qvac-100-remote-london-273021",
    "title": "Product Engineering Lead (QVAC) (100% remote)",
    "company": "Tether Operations Limited",
@@ -515,6 +530,21 @@
    "hiring_manager_search": "https://www.linkedin.com/search/results/people/?keywords=%22Tether%20Operations%20Limited%22%20%22engineering%20manager%22%20OR%20%22head%20of%20engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22",
    "recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=%22Tether%20Operations%20Limited%22%20recruiter%20OR%20%22talent%20acquisition%22",
    "first_seen": "2026-12-19",
+   "status": "new"
+  },
+  {
+   "source": "Arbeitnow",
+   "id": "an-remote-senior-product-engineer-germany-133291",
+   "title": "Senior Product Engineer (m/f/x)",
+   "company": "Makersite GmbH",
+   "location": "Remote job",
+   "remote": true,
+   "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-product-engineer-germany-133291",
+   "posted": "2026-12-24",
+   "score": 52,
+   "hiring_manager_search": "https://www.linkedin.com/search/results/people/?keywords=%22Makersite%20GmbH%22%20%22engineering%20manager%22%20OR%20%22head%20of%20engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22",
+   "recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=%22Makersite%20GmbH%22%20recruiter%20OR%20%22talent%20acquisition%22",
+   "first_seen": "2026-12-25",
    "status": "new"
   },
   {
