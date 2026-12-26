@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T13:01",
+ "updated": "2026-12-26T12:24",
  "jobs": [
   {
    "source": "manual",
@@ -395,6 +395,21 @@
    "hiring_manager_search": "https://www.linkedin.com/search/results/people/?keywords=%22B-works%22%20%22engineering%20manager%22%20OR%20%22head%20of%20engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22",
    "recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=%22B-works%22%20recruiter%20OR%20%22talent%20acquisition%22",
    "first_seen": "2026-12-16",
+   "status": "new"
+  },
+  {
+   "source": "Arbeitnow",
+   "id": "an-remote-senior-staff-product-engineer-full-stack-koln-26050",
+   "title": "Senior/Staff Product Engineer (Full Stack) (m/f/d)",
+   "company": "epilot GmbH",
+   "location": "Remote job",
+   "remote": true,
+   "url": "https://www.arbeitnow.com/jobs/companies/epilot-gmbh/remote-senior-staff-product-engineer-full-stack-koln-26050",
+   "posted": "2026-12-26",
+   "score": 64,
+   "hiring_manager_search": "https://www.linkedin.com/search/results/people/?keywords=%22epilot%20GmbH%22%20%22engineering%20manager%22%20OR%20%22head%20of%20engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22",
+   "recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=%22epilot%20GmbH%22%20recruiter%20OR%20%22talent%20acquisition%22",
+   "first_seen": "2026-12-26",
    "status": "new"
   },
   {
