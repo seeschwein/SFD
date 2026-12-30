@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T14:30",
+ "updated": "2026-12-30T13:38",
  "jobs": [
   {
    "source": "manual",
@@ -414,6 +414,21 @@
   },
   {
    "source": "Arbeitnow",
+   "id": "an-senior-front-end-developer-berlin-63333",
+   "title": "Senior Front-End Developer",
+   "company": "Resourceful Talent Group",
+   "location": "Berlin",
+   "remote": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/resourceful-talent-group/senior-front-end-developer-berlin-63333",
+   "posted": "2026-12-29",
+   "score": 69,
+   "hiring_manager_search": "https://www.linkedin.com/search/results/people/?keywords=%22Resourceful%20Talent%20Group%22%20%22engineering%20manager%22%20OR%20%22head%20of%20engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22",
+   "recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=%22Resourceful%20Talent%20Group%22%20recruiter%20OR%20%22talent%20acquisition%22",
+   "first_seen": "2026-12-30",
+   "status": "new"
+  },
+  {
+   "source": "Arbeitnow",
    "id": "an-freelance-senior-drupal-front-end-developer-remote-berlin-110898",
    "title": "Freelance Senior Drupal Front-end Developer (m/f/d), remote",
    "company": "B-works",
@@ -710,6 +725,21 @@
    "hiring_manager_search": "https://www.linkedin.com/search/results/people/?keywords=%22Bsteuern%22%20%22engineering%20manager%22%20OR%20%22head%20of%20engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22",
    "recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=%22Bsteuern%22%20recruiter%20OR%20%22talent%20acquisition%22",
    "first_seen": "2026-12-16",
+   "status": "new"
+  },
+  {
+   "source": "Arbeitnow",
+   "id": "an-ai-product-engineer-java-berlin-39918",
+   "title": "AI Product Engineer Java (m/w/d)",
+   "company": "ehotel AG",
+   "location": "Berlin",
+   "remote": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/ehotel-ag/ai-product-engineer-java-berlin-39918",
+   "posted": "2026-12-29",
+   "score": 39,
+   "hiring_manager_search": "https://www.linkedin.com/search/results/people/?keywords=%22ehotel%20AG%22%20%22engineering%20manager%22%20OR%20%22head%20of%20engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22",
+   "recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=%22ehotel%20AG%22%20recruiter%20OR%20%22talent%20acquisition%22",
+   "first_seen": "2026-12-30",
    "status": "new"
   },
   {
