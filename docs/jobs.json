@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T13:52",
+ "updated": "2027-01-01T14:29",
  "jobs": [
   {
    "source": "manual",
@@ -354,6 +354,21 @@
   },
   {
    "source": "Arbeitnow",
+   "id": "an-senior-frontend-engineer-berlin-79488",
+   "title": "Senior Frontend Engineer",
+   "company": "Almedia",
+   "location": "Berlin",
+   "remote": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/almedia/senior-frontend-engineer-berlin-79488",
+   "posted": "2027-01-01",
+   "score": 75,
+   "hiring_manager_search": "https://www.linkedin.com/search/results/people/?keywords=%22Almedia%22%20%22engineering%20manager%22%20OR%20%22head%20of%20engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22",
+   "recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=%22Almedia%22%20recruiter%20OR%20%22talent%20acquisition%22",
+   "first_seen": "2027-01-01",
+   "status": "new"
+  },
+  {
+   "source": "Arbeitnow",
    "id": "an-senior-frontend-engineer-react-berlin-370713",
    "title": "Senior Frontend Engineer - React",
    "company": "Researchgate",
@@ -459,6 +474,21 @@
   },
   {
    "source": "Arbeitnow",
+   "id": "an-senior-software-engineer-typescript-rust-united-kingdom-79795",
+   "title": "Senior Software Engineer (Typescript / Rust)",
+   "company": "Reactive Markets",
+   "location": "Remote",
+   "remote": true,
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/reactive-markets/senior-software-engineer-typescript-rust-united-kingdom-79795",
+   "posted": "2027-01-01",
+   "score": 64,
+   "hiring_manager_search": "https://www.linkedin.com/search/results/people/?keywords=%22Reactive%20Markets%22%20%22engineering%20manager%22%20OR%20%22head%20of%20engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22",
+   "recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=%22Reactive%20Markets%22%20recruiter%20OR%20%22talent%20acquisition%22",
+   "first_seen": "2027-01-01",
+   "status": "new"
+  },
+  {
+   "source": "Arbeitnow",
    "id": "an-senior-manager-reactivation-strategy-all-genders-berlin-berlin-460393",
    "title": "Senior Manager Reactivation Strategy ( all genders)",
    "company": "hellofresh",
@@ -500,6 +530,21 @@
    "hiring_manager_search": "https://www.linkedin.com/search/results/people/?keywords=%22Girona%20Softwareentwicklung%20GmbH%22%20%22engineering%20manager%22%20OR%20%22head%20of%20engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22",
    "recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=%22Girona%20Softwareentwicklung%20GmbH%22%20recruiter%20OR%20%22talent%20acquisition%22",
    "first_seen": "2026-12-29",
+   "status": "new"
+  },
+  {
+   "source": "Arbeitnow",
+   "id": "an-senior-full-stack-engineer-with-german-government-solutions-liveeo-gmbh-berlin-office-hybrid-284821",
+   "title": "Senior Full Stack Engineer with German (f/m/x) - Government Solutions",
+   "company": "LiveEO GmbH",
+   "location": "LiveEO GmbH Berlin Office (Hybrid)",
+   "remote": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/liveeo-gmbh/senior-full-stack-engineer-with-german-government-solutions-liveeo-gmbh-berlin-office-hybrid-284821",
+   "posted": "2026-12-31",
+   "score": 63,
+   "hiring_manager_search": "https://www.linkedin.com/search/results/people/?keywords=%22LiveEO%20GmbH%22%20%22engineering%20manager%22%20OR%20%22head%20of%20engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22",
+   "recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=%22LiveEO%20GmbH%22%20recruiter%20OR%20%22talent%20acquisition%22",
+   "first_seen": "2027-01-01",
    "status": "new"
   },
   {
@@ -770,6 +815,21 @@
    "hiring_manager_search": "https://www.linkedin.com/search/results/people/?keywords=%22Reversinglabs%22%20%22engineering%20manager%22%20OR%20%22head%20of%20engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22",
    "recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=%22Reversinglabs%22%20recruiter%20OR%20%22talent%20acquisition%22",
    "first_seen": "2026-12-29",
+   "status": "new"
+  },
+  {
+   "source": "Arbeitnow",
+   "id": "an-ki-entwickler-fullstack-ki-agenten-und-sprache-in-apps-typescript-oder-python-stuttgart-31040",
+   "title": "KI-Entwickler Fullstack – KI-Agenten und Sprache in Apps, TypeScript oder Python (m/w/d)",
+   "company": "Rockstardevelopers GmbH",
+   "location": "Stuttgart",
+   "remote": true,
+   "url": "https://www.arbeitnow.com/jobs/companies/rockstardevelopers-gmbh/ki-entwickler-fullstack-ki-agenten-und-sprache-in-apps-typescript-oder-python-stuttgart-31040",
+   "posted": "2027-01-01",
+   "score": 34,
+   "hiring_manager_search": "https://www.linkedin.com/search/results/people/?keywords=%22Rockstardevelopers%20GmbH%22%20%22engineering%20manager%22%20OR%20%22head%20of%20engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22",
+   "recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=%22Rockstardevelopers%20GmbH%22%20recruiter%20OR%20%22talent%20acquisition%22",
+   "first_seen": "2027-01-01",
    "status": "new"
   },
   {
