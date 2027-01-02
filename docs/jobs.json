@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T14:29",
+ "updated": "2027-01-02T12:59",
  "jobs": [
   {
    "source": "manual",
@@ -75,6 +75,21 @@
    "hiring_manager_search": "https://www.linkedin.com/search/results/people/?keywords=%22Evalion%20GmbH%22%20%22engineering%20manager%22%20OR%20%22head%20of%20engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22",
    "recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=%22Evalion%20GmbH%22%20recruiter%20OR%20%22talent%20acquisition%22",
    "first_seen": "2026-12-16",
+   "status": "new"
+  },
+  {
+   "source": "Arbeitnow",
+   "id": "an-senior-software-engineer-frontend-focus-berlin-122443",
+   "title": "Senior Software Engineer (Frontend focus)",
+   "company": "Ecosia",
+   "location": "Berlin / fully remote",
+   "remote": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/ecosia/senior-software-engineer-frontend-focus-berlin-122443",
+   "posted": "2027-01-02",
+   "score": 87,
+   "hiring_manager_search": "https://www.linkedin.com/search/results/people/?keywords=%22Ecosia%22%20%22engineering%20manager%22%20OR%20%22head%20of%20engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22",
+   "recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=%22Ecosia%22%20recruiter%20OR%20%22talent%20acquisition%22",
+   "first_seen": "2027-01-02",
    "status": "new"
   },
   {
@@ -186,21 +201,6 @@
   },
   {
    "source": "Ashby",
-   "id": "ab-peec-aee622f9-4b02-4cd1-b8b1-39b2e5f6c3dc",
-   "title": "Senior Fullstack Engineer",
-   "company": "peec",
-   "location": "Berlin",
-   "remote": false,
-   "url": "https://jobs.ashbyhq.com/peec/aee622f9-4b02-4cd1-b8b1-39b2e5f6c3dc",
-   "posted": "2026-11-17",
-   "score": 81,
-   "hiring_manager_search": "https://www.linkedin.com/search/results/people/?keywords=%22peec%22%20%22engineering%20manager%22%20OR%20%22head%20of%20engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22",
-   "recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=%22peec%22%20recruiter%20OR%20%22talent%20acquisition%22",
-   "first_seen": "2026-12-17",
-   "status": "new"
-  },
-  {
-   "source": "Ashby",
    "id": "ab-peec-6b91aeeb-f051-4f48-8d16-44d3f0a6f186",
    "title": "Senior Frontend Engineer",
    "company": "peec",
@@ -227,6 +227,21 @@
    "hiring_manager_search": "https://www.linkedin.com/search/results/people/?keywords=%22Taktile%22%20%22engineering%20manager%22%20OR%20%22head%20of%20engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22",
    "recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=%22Taktile%22%20recruiter%20OR%20%22talent%20acquisition%22",
    "first_seen": "2026-12-16",
+   "status": "new"
+  },
+  {
+   "source": "Arbeitnow",
+   "id": "an-senior-software-engineer-frontend-focus-parental-cover-berlin-295986",
+   "title": "Senior Software Engineer (Frontend focus, Parental cover)",
+   "company": "Ecosia",
+   "location": "Berlin / fully remote",
+   "remote": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/ecosia/senior-software-engineer-frontend-focus-parental-cover-berlin-295986",
+   "posted": "2027-01-02",
+   "score": 81,
+   "hiring_manager_search": "https://www.linkedin.com/search/results/people/?keywords=%22Ecosia%22%20%22engineering%20manager%22%20OR%20%22head%20of%20engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22",
+   "recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=%22Ecosia%22%20recruiter%20OR%20%22talent%20acquisition%22",
+   "first_seen": "2027-01-02",
    "status": "new"
   },
   {
@@ -713,6 +728,21 @@
    "status": "new"
   },
   {
+   "source": "Arbeitnow",
+   "id": "an-ki-entwickler-fullstack-ki-agenten-und-sprache-in-apps-typescript-oder-python-stuttgart-31040",
+   "title": "KI-Entwickler Fullstack – KI-Agenten und Sprache in Apps, TypeScript oder Python (m/w/d)",
+   "company": "Rockstardevelopers GmbH",
+   "location": "Berlin",
+   "remote": true,
+   "url": "https://www.arbeitnow.com/jobs/companies/rockstardevelopers-gmbh/ki-entwickler-fullstack-ki-agenten-und-sprache-in-apps-typescript-oder-python-stuttgart-31040",
+   "posted": "2027-01-01",
+   "score": 49,
+   "hiring_manager_search": "https://www.linkedin.com/search/results/people/?keywords=%22Rockstardevelopers%20GmbH%22%20%22engineering%20manager%22%20OR%20%22head%20of%20engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22",
+   "recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=%22Rockstardevelopers%20GmbH%22%20recruiter%20OR%20%22talent%20acquisition%22",
+   "first_seen": "2027-01-01",
+   "status": "new"
+  },
+  {
    "source": "Remotive",
    "id": "rm-2091165",
    "title": "Full-Stack Developer",
@@ -815,21 +845,6 @@
    "hiring_manager_search": "https://www.linkedin.com/search/results/people/?keywords=%22Reversinglabs%22%20%22engineering%20manager%22%20OR%20%22head%20of%20engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22",
    "recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=%22Reversinglabs%22%20recruiter%20OR%20%22talent%20acquisition%22",
    "first_seen": "2026-12-29",
-   "status": "new"
-  },
-  {
-   "source": "Arbeitnow",
-   "id": "an-ki-entwickler-fullstack-ki-agenten-und-sprache-in-apps-typescript-oder-python-stuttgart-31040",
-   "title": "KI-Entwickler Fullstack – KI-Agenten und Sprache in Apps, TypeScript oder Python (m/w/d)",
-   "company": "Rockstardevelopers GmbH",
-   "location": "Stuttgart",
-   "remote": true,
-   "url": "https://www.arbeitnow.com/jobs/companies/rockstardevelopers-gmbh/ki-entwickler-fullstack-ki-agenten-und-sprache-in-apps-typescript-oder-python-stuttgart-31040",
-   "posted": "2027-01-01",
-   "score": 34,
-   "hiring_manager_search": "https://www.linkedin.com/search/results/people/?keywords=%22Rockstardevelopers%20GmbH%22%20%22engineering%20manager%22%20OR%20%22head%20of%20engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22",
-   "recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=%22Rockstardevelopers%20GmbH%22%20recruiter%20OR%20%22talent%20acquisition%22",
-   "first_seen": "2027-01-01",
    "status": "new"
   },
   {
@@ -995,21 +1010,6 @@
    "hiring_manager_search": "https://www.linkedin.com/search/results/people/?keywords=%22ZAUBAR%22%20%22engineering%20manager%22%20OR%20%22head%20of%20engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22",
    "recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=%22ZAUBAR%22%20recruiter%20OR%20%22talent%20acquisition%22",
    "first_seen": "2026-12-18",
-   "status": "new"
-  },
-  {
-   "source": "Ashby",
-   "id": "ab-openai-7447dd43-9bf5-445f-bb8c-ba57756c8d04",
-   "title": "Full Stack Software Engineer, Dots for Companies",
-   "company": "openai",
-   "location": "San Francisco",
-   "remote": true,
-   "url": "https://jobs.ashbyhq.com/openai/7447dd43-9bf5-445f-bb8c-ba57756c8d04",
-   "posted": "2026-11-17",
-   "score": 22,
-   "hiring_manager_search": "https://www.linkedin.com/search/results/people/?keywords=%22openai%22%20%22engineering%20manager%22%20OR%20%22head%20of%20engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22",
-   "recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=%22openai%22%20recruiter%20OR%20%22talent%20acquisition%22",
-   "first_seen": "2026-12-16",
    "status": "new"
   },
   {
